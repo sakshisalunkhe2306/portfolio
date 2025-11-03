@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sakshi salunkhe — Designer & Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Sakshi salunkhe — B.Tech CSE  student, UI/UX & Web Designer, Frontend developer." />
+
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#00bcd4;
+      --muted:#94a3b8;
+      --glass: rgba(255,255,255,0.04);
+      --radius:14px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#071020 0%,#071428 100%);color:#e6eef6}
+    a{color:var(--accent);text-decoration:none}
+
+    /* Layout */
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 28px}
+    .logo{font-weight:700;letter-spacing:0.4px}
+    nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0}
+    nav a{padding:8px 12px;border-radius:10px}
+    nav a:hover{background:var(--glass)}
+
+    .container{max-width:1100px;margin:28px auto;padding:24px}
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:center}
+    .hero-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:26px;border-radius:var(--radius);box-shadow:0 10px 30px rgba(2,6,23,0.6)}
+
+    .intro h1{font-size:28px;margin:0 0 8px}
+    .intro p{color:var(--muted);margin:0 0 16px}
+    .cta{display:flex;gap:12px}
+    .btn{background:var(--accent);color:#061220;padding:10px 14px;border-radius:10px;font-weight:600}
+    .btn.outline{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--accent)}
+
+    .profile{width:100%;height:360px;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,0.03)}
+    .profile img{width:100%;height:100%;object-fit:cover;display:block}
+
+    /* Sections */
+    section{margin-top:26px}
+    h2{margin:8px 0 14px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+
+    .card{background:var(--card);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.02)}
+    .muted{color:var(--muted)}
+
+    /* Skills */
+    .skills{display:flex;flex-wrap:wrap;gap:10px}
+    .chip{background:rgba(255,255,255,0.03);padding:8px 12px;border-radius:999px;color:var(--muted);font-weight:600}
+
+    /* Projects */
+    .project{display:flex;gap:14px;align-items:flex-start}
+    .project img{width:140px;height:90px;object-fit:cover;border-radius:8px}
+    .project h3{margin:0 0 6px}
+    .badges{display:flex;gap:8px;margin-top:8px}
+    .badge{background:rgba(255,255,255,0.03);padding:6px 8px;border-radius:8px;font-size:13px;color:var(--muted)}
+
+    /* Gallery */
+    .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+    .gallery img{width:100%;height:140px;object-fit:cover;border-radius:8px}
+
+    /* Contact */
+    .contact-grid{display:grid;grid-template-columns:1fr 320px;gap:20px}
+    .form input,.form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.03);background:transparent;color:inherit}
+    .form textarea{min-height:120px}
+
+    footer{margin-top:36px;text-align:center;color:var(--muted);padding:18px 8px}
+
+    /* Responsive */
+    @media (max-width:980px){.hero{grid-template-columns:1fr} .grid{grid-template-columns:repeat(2,1fr)} .gallery{grid-template-columns:repeat(2,1fr)} .contact-grid{grid-template-columns:1fr}}
+    @media (max-width:520px){.grid{grid-template-columns:1fr} .gallery{grid-template-columns:1fr} header{padding:12px}} 
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Sakshi Salunkhe</div>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#designs">Designs</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-card intro">
+        <h1>Hi, I'm <span style="color:var(--accent)">Sakshi Salunkhe</span></h1>
+        <p class="muted">B.Tech (CSE) student • UI/UX & Web Designer • Frontend Developer</p>
+        <p class="muted">I design clean user interfaces and build interactive web experiences. I combine design thinking with practical code to deliver polished projects.</p>
+
+        <div class="cta">
+          <a class="btn" href="#contact">Hire Me</a>
+          <a class="btn outline" href="resume.pdf" target="_blank">Download Resume</a>
+        </div>
+
+        <div style="margin-top:18px">
+          <h3 style="margin:0 0 8px">Contact</h3>
+          <p class="muted" style="margin:0">Email: <a href="mailto:sakshisalunkhe2306@gmail.com">sakshisalunkhe2306@gmail.com</a></p>
+          <p class="muted" style="margin:0">Phone: 8010960723</p>
+        </div>
+
+        <div style="margin-top:16px">
+          <h3 style="margin:0 0 8px">Education</h3>
+          <p class="muted" style="margin:0">B.Tech — CSE, Adarsh Institute of Technology & Research Centre Vita (Last year)</p>
+        </div>
+      </div>
+
+      <aside class="profile card" style="padding:0">
+        <img src="images/ok.jpg" alt="Sakshi salunkhe — profile picture">
+      </aside>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="grid">
+        <div class="card">
+          <p>I am a B.Tech CSE student with a passion for design and frontend development. I enjoy turning ideas into usable interfaces and building projects that solve real problems. My toolkit includes HTML, CSS, JavaScript, Python, and design prototyping tools like Figma.</p>
+        </div>
+
+        <div class="card">
+          <h3>Strengths</h3>
+          <ul class="muted">
+            <li>UI/UX design fundamentals</li>
+            <li>Responsive frontend development</li>
+            <li>Problem-Solving Leader</li>
+            <li>Effective Communicator</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Awards & Achievements</h3>
+          <p class="muted">Delivered a Seminar on Computer Science Trends • Certified in C/C++ Programming • College project showcase</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="card">
+        <div class="skills">
+          <span class="chip">HTML</span>
+          <span class="chip">CSS / SCSS</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">C & C++ language</span>
+          <span class="chip">Java</span>
+          <span class="chip">Python</span>
+          <span class="chip">VS code</span>
+          <span class="chip">Git & GitHub</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2>Selected Projects</h2>
+      <div class="grid">
+        <div class="card project">
+          <img src="images/shoping mall.jpg" alt="project 1">
+          <div>
+            <h3>Shoping mall</h3>
+            <p class="muted">Shopping Mall Project: A web-based platform that allows users to browse, search, and purchase products from multiple stores with an easy-to-use interface and secure checkout systemc.</p>
+            <div class="badges">
+              <span class="badge">HTML</span>
+              <span class="badge">CSS</span>
+              <span class="badge">JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card project">
+          <img src="images/skill.jpg" alt="project 2">
+          <div>
+            <h3>Skill share web</h3>
+            <p class="muted">Skill Share Website for Students: A platform that enables students to learn, share, and grow their skills through online courses and peer collaboration.</p>
+            <div class="badges">
+              <span class="badge">HTML/CSS</span>
+              <span class="badge">JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card project">
+          <img src="images/port.jpg" alt="project 3">
+          <div>
+            <h3>Portfolio Website (This Site)</h3>
+            <p class="muted">A responsive personal website showcasing design work and projects — built with plain HTML/CSS.</p>
+            <div class="badges">
+              <span class="badge">Responsive</span>
+              <span class="badge">Accessible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESIGNS / GALLERY -->
+    <section id="designs">
+      <h2>Design Gallery</h2>
+      <div class="gallery">
+        <img src="images/de1.jpg" alt="design 1">
+        <img src="images/de2.jpg" alt="design 2">
+        <img src="images/de3.jpg" alt="design 3">
+        <img src="images/de4.jpg" alt="design 4">
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div class="card">
+          <h3>Let's build something</h3>
+          <p class="muted">Email me at <a href="mailto:sakshisalunkhe2306@gmail.com">sakshisalunkhe2306@gmail.com</a> or fill the form to send a message.</p>
+
+          <p class="muted">LinkedIn: <a href="https://www.linkedin.com/in/sakshi-salunkhe-b4a075277" target="_blank">www.linkedin.com/in/sakshi-salunkhe-b4a075277</a></p>
+        </div>
+
+        <form class="card form" action="submitfeedback.html" method="get">
+          <label class="muted">Name</label>
+          <input type="text" name="name" placeholder="Your name" required>
+
+          <label class="muted" style="margin-top:8px">Email</label>
+          <input type="email" name="email" placeholder="you@example.com" required>
+
+          <label class="muted" style="margin-top:8px">Message</label>
+          <textarea name="message" placeholder="How can I help?" required></textarea>
+
+          <div style="margin-top:12px;display:flex;gap:10px">
+            <button type="submit" class="btn">Send Message</button>
+            <a class="btn outline" href="mailto:sakshisalunkhe2306@gmail.com">Email Me</a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2025 Sakshi Salunkhe — B.Tech (CSE). Built with ❤️ • <a href="#">Terms</a> • <a href="#">Privacy</a></p>
+    </footer>
+  </main>
+</body>
+</html>
